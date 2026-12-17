@@ -1,0 +1,23 @@
+[project]
+name = "p2a-fingate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp==4.2.0",
+    "httpx>=0.28",
+    "pydantic>=2.7",
+    "pyjwt[crypto]>=2.10",
+    "pytest>=8",
+    "pyyaml>=6.0",
+    "starlette>=0.46",
+    "uvicorn>=0.34",
+]
+
+[project.scripts]
+p2a-fingate = "p2a_fingate:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
